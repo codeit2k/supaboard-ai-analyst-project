@@ -7,7 +7,7 @@ This project demonstrates my ability to untangle messy datasets, build semantic 
 ## 🚀 Live Demo
 Click the button below to run the analysis live in Google Colab:
 
-[![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/codeit2k/supaboard-ai-analyst-project/blob/main/Supaboard_Analysis_Project.ipynb)
+[![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/codeit2k/CODSOFT/supaboard-ai-analyst-project/blob/main/Supaboard_Analysis_Project.ipynb)
 
 ## 📊 Project Goals
 - **Client Success:** Cleaned messy Healthcare billing data to identify $15k+ in "Leaked Revenue."
